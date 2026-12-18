@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Pacote mínimo que exibe \"hello world\" ao ser instalado",
   "scripts": {
-    "postinstall": "node -e \"console.log('hello world')\""
+    "install": "node -e \"console.log('hello world')\""
   },
   "license": "MIT"
 }
