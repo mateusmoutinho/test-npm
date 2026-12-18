@@ -1,0 +1,1 @@
+Olá! Este arquivo foi copiado para o seu projeto pelo script de install do pacote test-npm.
